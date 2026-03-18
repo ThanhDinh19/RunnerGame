@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Runner Game</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="game-wrapper">
+    <div class="hud">
+      <div>Điểm: <span id="score">0</span></div>
+      <div>Coin: <span id="coins">0</span></div>
+      <div>Tốc độ: <span id="speed">1</span></div>
+    </div>
+
+    <canvas id="gameCanvas" width="480" height="720"></canvas>
+
+    <div id="startScreen" class="overlay">
+      <h1>RUNNER GAME</h1>
+      <p>← → để đổi lane</p>
+      <p>Space / ↑ để nhảy</p>
+      <button id="startBtn">Bắt đầu</button>
+    </div>
+
+    <div id="gameOverScreen" class="overlay hidden">
+      <h1>Game Over</h1>
+      <p>Điểm: <span id="finalScore">0</span></p>
+      <p>Coin: <span id="finalCoins">0</span></p>
+      <button id="restartBtn">Chơi lại</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
